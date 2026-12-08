@@ -1,8 +1,8 @@
 <h2 align="center">
-✨Rethinking Bias in Open-Vocabulary Object Detection (Under Review)
+Rethinking Bias in Open-Vocabulary Object Detection (Under Review)
 </h2>
 
-## 📍Installation
+## Installation
 ### Requirements
 - Linux with Cuda == 11.1.
 - Python == 3.8.20.
@@ -21,7 +21,7 @@ pip install torch==1.9.0+cu111 torchvision==0.10.0+cu111 torchaudio==0.9.0 -f ht
 
 ```
 
-## 🚀Benchmark evaluation and training
+## Benchmark evaluation and training
 
 Please first [prepare datasets](prepare_datasets.md).
 
@@ -45,6 +45,5 @@ Download the trained network weights.
 | [config_RN50](configs/TLDet_OVCOCO_CLIP_R50_1x_caption.yaml) | 36.1      | 54.5            |49.7             | [weight](https://drive.google.com/file/d/1MSO7x6Pv4ocK8PCpCCY3IUe-EXweTucS/view?usp=drive_link)| 
 
 
-## 🤝Acknowledgement
+## Acknowledgement
 This repository was built on top of [Detectron2](https://github.com/facebookresearch/detectron2), [Detic](https://github.com/facebookresearch/Detic.git), [RegionCLIP](https://github.com/microsoft/RegionCLIP.git), [OVR-CNN](https://github.com/alirezazareian/ovr-cnn), [VLDet](https://github.com/clin1223/VLDet) and [Object Centric Open Vocabulary Detection](https://github.com/hanoonaR/object-centric-ovd). We thank for their hard work.
-# D2et
